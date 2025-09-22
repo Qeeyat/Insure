@@ -78,6 +78,8 @@ nav ul .btn a:hover{
 
 /* Main */
 main{
+    display: flex;
+    position: relative;
     padding: 170px 160px;
 }
 
@@ -90,6 +92,14 @@ main{
     align-items: self-start;
     justify-content: center;
     gap: 50px;
+}
+
+.main-mobile-img{
+    display: none;
+}
+
+.main-mobile-img-right{
+    display: none;
 }
 
 main h1{
@@ -141,6 +151,7 @@ hr{
 
 .main-bg-img-left{
     position: absolute;
+    top: 590px;
     left: 0px;
 }
 
@@ -224,7 +235,10 @@ section .find{
 
 .find-img img{
     width: 100%;
-    
+}
+
+.find-mobile-img{
+    display: none;
 }
 
 /* Footer */
@@ -289,9 +303,9 @@ hr{
     left: 0;
 }
 
-@media screen and (max-width: 510px){
+@media screen and (max-width: 555px){
     body{
-        background-color: red;
+        /* background-color: red; */
     }
     
     nav{
@@ -315,9 +329,7 @@ hr{
         text-decoration: none;
 
     }
-    nav ul {
-        /* display: flex; */
-    }
+  
     .toggle-btn{
         display: block;
         padding: 8px 15px;
@@ -325,5 +337,160 @@ hr{
         border: 2px solid hsl(256, 26%, 20%);
         font-size: 30px;
     }
+
+    main{
+        flex-direction: column-reverse;
+        padding: 70px 0px 0px 0px;
+        align-items: center;
+        text-align: center;
+        gap: 30px;
+    }
     
+    .main-img{
+        position: static;
+        width: 100%;
+        top: 0;
+        left: 0;
+    }
+
+    .main-bg-img, .main-bg-img-left{
+        display: none;
+    }
+
+    .main-section{
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 80%;
+        gap: 25px;
+        padding: 90px 0px;
+    }
+
+    .main-section h1{
+        /* font-size: 80px; */
+        line-height: 60px;
+    }
+
+    .main-section p{
+        font-size: 16px;
+        line-height: 25px;
+    }
+
+    main hr{
+        display: none;
+    }
+
+    .main-mobile-img{
+        display: flex;
+        position: absolute;
+        top: -35px;
+        left:-50px;
+        z-index: 0;
+        width: 100%;
+    }
+
+    .button{
+        margin-top: 20px;
+        padding: 10px 30px;
+        font-size: 14px;
+    }
+
+    section.different{
+        justify-content: center;
+        align-items: center;
+        margin: 0px;
+        padding: 70px;
+        gap: 40px;
+    }
+    
+    .different hr{
+        margin: 50px 0px 0px 0px;
+        width: 60%;
+        border: 1px solid hsl(273, 4%, 51%);
+        font-size: 50px;
+        text-align: center;
+    }
+
+    .different-flex{
+        margin-top: 30px;
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+    }
+
+    .different-item{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 80%;
+        gap: 20px;
+        text-align: center;
+    }
+    
+    .main-mobile-img-right{
+        display: flex;
+        position: absolute;
+        top: 360px;
+        /* left: 170px; */
+        z-index: 0;
+        width: 100%;
+    }
+
+    section .find{
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 20px;
+        width: 80%;
+        margin: 100px auto 150px auto;
+        gap: 30px;
+    }
+
+    .find h2{
+        font-size: 50px;
+        line-height: 50px;
+        width: 100%;
+    }
+
+    .find-img{
+        display: none;
+    }
+
+    .find-mobile-img{
+        display: flex;
+        position: absolute;
+        top: 0px;
+        /* right: -70px; */
+        z-index: 0;
+        width: 100%;
+    }
+
+    footer{
+        padding: 50px 100px;
+    }
+    
+    .footer-logo{
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        padding: 40px 0px 20px 0px;
+    }
+
+    footer hr{
+        width: 100%;
+        border: 1px solid hsl(273, 4%, 51%);
+    }
+
+    .footer-links{
+        grid-template-columns: repeat(1, 1fr);
+        row-gap: 30px;
+        column-gap: 50px;
+        justify-items: center;
+        text-align: center;
+        padding: 30px 0px;
+    }
+
+    .footer-links-column h3{
+        margin: 40px 0 20px;
+    }
 }
